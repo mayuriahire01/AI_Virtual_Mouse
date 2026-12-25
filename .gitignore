@@ -1,0 +1,41 @@
+# Environment secrets
+.env
+.env.local
+
+# Virtual environments
+venv/
+.venv/
+venv_linux/
+cv_env/
+
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyd
+
+# Testing & Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# IDE & Editor artifacts
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Operating System artifacts
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# Runtime-generated screenshots & media
+Screenshots/
+src/Screenshots/
+render_demo/
+
+D:\work\project\virtual mouse\Virtual_Mouse_Pro_Final_Audit_Report.pdf
